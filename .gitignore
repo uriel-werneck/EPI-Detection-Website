@@ -9,4 +9,4 @@ processed_*
 *.jpeg
 *.jpg
 *.png
-users.db
+*.db
