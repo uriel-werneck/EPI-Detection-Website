@@ -1,33 +1,48 @@
-# Projeto de Detecção de Objetos com YOLOv8 e Flask
+# 👷🏼‍♀️ EPI-Detection-Website
 
 Este projeto utiliza o modelo YOLOv8 para detecção de objetos em imagens e vídeos, integrando-o a uma aplicação web com Flask. O modelo YOLOv8 é utilizado para identificar e rotular objetos em tempo real, como capacetes, coletes, botas, entre outros, em imagens ou vídeos enviados pelos usuários.
 
-## Funcionalidades
+## ✅ Funcionalidades
 
-- **Upload de Imagens e Vídeos:** O usuário pode enviar imagens (PNG, JPG, JPEG) e vídeos (MP4) para o servidor.
-- **Detecção de Objetos:** O modelo YOLOv8 detecta objetos nas imagens e vídeos enviados.
-- **Relatórios de Detecção:** Para cada imagem processada, um relatório de texto é gerado com os objetos detectados.
-- **Exibição de Resultados:** As imagens com caixas delimitadoras e os rótulos dos objetos são exibidas após o processamento.
+- Detecção de EPIs
+- Relatório
+- Dashboard
+- Sistema de Cadastro e Login
+- Persistência de dados em banco SQLite
+- Interface web responsiva
 
-## Apresentação do Projeto
+## ⚙️ Configurando Projeto
 
-Aqui está uma demonstração do funcionamento do sistema:
+1.  **Clone o repositório:**
+    ```bash
+    git clone https://github.com/uriel-werneck/EPI-Detection-Website.git
+    cd EPI-Detection-Website
+    ```
 
-![Demonstração do sistema](Video.gif)
+2.  **Instale um ambiente virtual (Recomendado)**
+    ```bash
+    python -m venv .venv
+    ```
 
-## Requisitos
+3.  **Ative o ambiente virtual (Windows)**
+    ```bash
+    .venv\Scripts\activate
+    ```
 
-- Python 3.x
-- Flask
-- OpenCV
-- Ultralytics (para YOLOv8)
-- Torch (PyTorch)
+4.  **Instale as dependências**
+    ```bash
+    pip install -r requirements.txt
+    ```
 
-## Instalação
+# 🚀 Inicie a aplicação
+```bash
+python app.py
+```
 
-1. Clone este repositório:
+## 💻 Abra o navegador e digite
+```
+http://127.0.0.1:5000
+```
 
-   ```bash
-   git clone <url-do-repositorio>
-   cd <diretorio-do-projeto>
-   pip install -r requirements.txt
+## 📊 Demonstração
+https://github.com/user-attachments/assets/8c6ef570-7b61-4de1-86ce-a8029a152b36
