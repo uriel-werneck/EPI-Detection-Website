@@ -2,7 +2,7 @@
 static/results/
 static/txt/
 static/uploads/
-_pycache_/
+__pycache__/
 *.pyc
 processed_*
 *.txt
